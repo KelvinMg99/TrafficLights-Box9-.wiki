@@ -87,7 +87,7 @@ void ChangeLights() {
   digitalWrite(YellowLed, LOW);
   digitalWrite(GreenLed, HIGH);
   bells();
-  delay(2000);
+  delay(320);
   
   digitalWrite(GreenLed, LOW);
   digitalWrite(YellowLed, HIGH);
