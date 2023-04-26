@@ -1,5 +1,7 @@
 Version 1
 
+The lights are functional, the button is non functional
+
 ![E85079D2-399F-4549-8B9D-B98700540313](https://user-images.githubusercontent.com/131699637/234611084-57b45639-02e4-47a6-9ca5-545e10cad19c.jpeg)
 
 Version 2
@@ -10,6 +12,8 @@ Version 3
 
 ![90260CDB-8BCA-4F8A-80B3-E0F2800E6203](https://user-images.githubusercontent.com/131699637/234611960-298a8b5b-be5f-4aa3-abb4-bfd422574076.jpeg)
 
-Version 4
+Version 4 (4/26/2023)
+
+The buzzer is functional
 
 ![446F68A7-04B8-433A-951C-2C36B40A3936](https://user-images.githubusercontent.com/131699637/234612105-0deff928-8e8d-4ed1-911e-9e4faac73a2b.jpeg)
