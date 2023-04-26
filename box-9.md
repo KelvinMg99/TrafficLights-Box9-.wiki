@@ -56,6 +56,8 @@ void ButtonPressed() {
 
 (4/26/2023)
 
+The code is cleaned up and the buzzer now plays jiggle bells
+
 int GreenLed = 8;
 int YellowLed = 9;
 int RedLed = 10;
