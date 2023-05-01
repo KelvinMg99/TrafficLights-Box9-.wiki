@@ -27,3 +27,10 @@ Version 5 (4/28/2023)
 Junction in progress.
 
 ![303420C8-C019-48E1-947F-6BD778810A16](https://user-images.githubusercontent.com/131699637/235217610-343eb04a-09bd-4616-b295-602f600d88b3.jpeg)
+
+Version 6 (5/1/2023)
+
+Continued work on junction.
+
+![F495B73C-4B8F-4462-B3A7-D38410A361FA](https://user-images.githubusercontent.com/131699637/235512239-0bfa9f40-8065-4e40-a3ab-f4dfa58a4015.jpeg)
+
