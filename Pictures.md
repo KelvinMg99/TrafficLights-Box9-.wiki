@@ -34,3 +34,9 @@ Continued work on junction.
 
 ![F495B73C-4B8F-4462-B3A7-D38410A361FA](https://user-images.githubusercontent.com/131699637/235512239-0bfa9f40-8065-4e40-a3ab-f4dfa58a4015.jpeg)
 
+Version 7 (5/2/2023)
+
+2 working buttons, half working buzzer.
+
+![4E4BA286-9979-47B6-A415-C5D486ED527A](https://user-images.githubusercontent.com/131699637/235745273-49e9ad23-3bc4-4d5f-a459-fdffb3fe8ddc.jpeg)
+
