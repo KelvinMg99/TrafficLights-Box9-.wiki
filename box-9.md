@@ -312,3 +312,89 @@ void bells() {
     delay(duration * 1.3);
   }
 }
+
+(5/2/2023)
+
+int GreenLed = 8;
+int YellowLed = 9;
+int RedLed = 10;
+
+int OurButton = 11;
+
+int Buzzer = 12;
+                                                                                                                                                           
+int melody[] = {  659, 659, 659, 0,   659, 659, 659, 0,   659, 659, 659, 0,  523, 659, 783, 0};
+int noteDurations[] = {200, 200, 400, 200, 200, 200, 400, 200, 200, 200, 400, 200, 200, 200, 400, 400};
+
+void setup() {
+  Serial.begin(9600);
+  
+  pinMode(RedLed, OUTPUT);
+  pinMode(YellowLed, OUTPUT);
+  pinMode(GreenLed, OUTPUT);
+
+  pinMode(OurButton, INPUT);
+  pinMode(Buzzer, OUTPUT);
+}
+
+void loop() {
+  ChangeLights();
+}
+
+void ChangeLights() {
+  Off(YellowLed);
+  On(GreenLed);
+  bells();
+  delay(320);
+    
+  Off(GreenLed);
+  On(YellowLed);
+  delay(2000);
+  
+  Off(YellowLed);
+  On(RedLed);
+    
+  for (int i = 0; i < 5000; i++) {
+    Serial.println(i);
+    ButtonPressed();
+    delay(1);
+  }
+  
+  Off(RedLed);
+  On(YellowLed);
+  delay(5000);
+}
+
+void On(int Led) {
+  digitalWrite(Led, HIGH);
+}
+
+void Off(int Led) {
+  digitalWrite(Led, LOW);
+}
+
+void ButtonPressed() {
+  if (digitalRead(OurButton) == HIGH) {
+    delay(1000);
+    if (digitalRead(OurButton) == HIGH) {
+      Serial.println("Button Pressed");
+      delay(2000);
+      Off(RedLed);
+      On(YellowLed);
+      delay(2000);
+      ChangeLights();
+    }
+  } 
+}
+
+void bells() {
+  for (int i = 0; i < 16; i++) {
+    int duration = noteDurations[i];
+    if (melody[i] == 0) {
+      noTone(Buzzer);
+    } else {
+      tone(Buzzer, melody[i], duration);
+    }
+    delay(duration * 1.3);
+  }
+}
