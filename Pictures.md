@@ -40,3 +40,10 @@ Version 7 (5/2/2023)
 
 ![4E4BA286-9979-47B6-A415-C5D486ED527A](https://user-images.githubusercontent.com/131699637/235745273-49e9ad23-3bc4-4d5f-a459-fdffb3fe8ddc.jpeg)
 
+Version 8 (5/3/2023)
+
+Works as intended both buttons work and both boards interact with the buzzer all that is needed is to change the code for the different boards
+
+![70B5F89B-531F-43F1-951C-369B2D5B1C40](https://user-images.githubusercontent.com/131699637/236016059-4c0da283-32de-49fc-827a-684cd1a8a66a.jpeg)
+
+
