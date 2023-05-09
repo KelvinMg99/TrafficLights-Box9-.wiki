@@ -50,10 +50,6 @@ Version 9 (5/9/2023)
 
 Redesign 
 
-
-![IMG_0987](https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/f6961284-4a5a-4294-a089-55072f45df45)
-![IMG_0360](https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/b97c95e3-76b5-46af-9399-46897cb9b3d1)
-![IMG_0986](https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/279fd3c1-9820-43af-928a-36e1a3be72fc)
-![IMG_1001](https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/a853dcca-55a5-4219-a4a7-1c55d8154826)
+(https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/a853dcca-55a5-4219-a4a7-1c55d8154826)
 
 
