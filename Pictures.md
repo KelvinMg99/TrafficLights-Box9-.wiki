@@ -48,8 +48,9 @@ Works as intended both buttons work and both boards interact with the buzzer all
 
 Version 9 (5/9/2023)
 
-Redesign 
+Redesign
 
-(https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/a853dcca-55a5-4219-a4a7-1c55d8154826)
+![IMG_1001](https://github.com/KelvinMg99/TrafficLights-Box9-/assets/131699637/48f74b14-fb00-4825-a658-98b67204da6f)
+
 
 
